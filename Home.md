@@ -84,7 +84,7 @@ The project itself will take approximately six months to complete, this would be
 ## Project budget
 | Budget Item | Amount | Running Total | Notes/Justifications |
 | --- | --- | --- | --- |
-| Technical Writers (6 months) | 4200 | 12600 | 3 technical writers |
+| Technical Writers (6 months) | 12600 | 12600 | 2 writers x 6300 each or 3 writer x 4200 each |
 | Volunteer stipends | 500 | 1500 | 3 volunteer stipends x 500 each |
 | Tshirt swag | 250 | 750 |  |
 | Swags for the 3 x Technical Writer |  |  |  |
